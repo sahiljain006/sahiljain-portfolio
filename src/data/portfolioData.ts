@@ -127,6 +127,27 @@ export const SITE = {
   ] as SkillCategory[],
   projects: [
     {
+      id: 'crickify',
+      title: 'Crickify AI',
+      sub: 'AI-Powered Cricket Learning & Training Platform',
+      desc: 'An interactive cricket platform combining AI coaching, video analysis, structured learning, training progress, match insights and cricket gaming to help players learn, practise and improve their game.',
+      problem: 'Aspiring cricketers often lack accessible, personalized feedback on batting and bowling technique alongside structured training and match insights.',
+      solution: 'Engineered a full-stack AI cricket platform powered by Google Gemini API and MediaPipe video analysis, paired with Firebase authentication, Cloud Firestore progress tracking, and interactive cricket modules.',
+      features: [
+        'AI coaching & match insights',
+        'MediaPipe video analysis',
+        'Structured learning & drills',
+        'Training progress tracking',
+        'Interactive cricket gaming',
+      ],
+      stack: ['React', 'TypeScript', 'Firebase', 'Google Gemini API', 'MediaPipe', 'Cloud Firestore'],
+      badge: 'ai',
+      mockGrad: 'linear-gradient(135deg, #ECFDF5, #EFF6FF)',
+      image: '/assets/CRICKIFY AI HERO.png',
+      github: 'https://github.com/sahiljain006/CrickifyAI',
+      demoUrl: 'https://crickify.vercel.app',
+    },
+    {
       id: 'futurelens',
       title: 'FutureLens',
       sub: 'AI-Powered Career Intelligence',
