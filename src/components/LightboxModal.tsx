@@ -61,7 +61,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
         {type === 'resume' && (
           <div style={{ textAlign: 'center', padding: '20px' }}>
             <img
-              src="/assets/SAHIL JAIN RESUME LATEST.jpg"
+              src="/assets/SAHIL JAIN RESUME DEC.jpg"
               alt="Sahil Jain Resume"
               style={{
                 width: '100%',
@@ -75,7 +75,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
             />
             <div style={{ marginTop: '18px', display: 'flex', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}>
               <a
-                href="/assets/SAHIL JAIN RESUME LATEST.jpg"
+                href="/assets/SAHIL JAIN RESUME DEC.jpg"
                 download="Sahil_Jain_Resume.jpg"
                 className="btn btn-p"
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '12px 26px' }}

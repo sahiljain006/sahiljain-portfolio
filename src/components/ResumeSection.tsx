@@ -67,12 +67,12 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onOpenPreview }) =
                 <circle cx="12" cy="12" r="10" />
                 <polyline points="12 6 12 12 16 14" />
               </svg>
-              Updated: October 2026
+              Updated: December 2026
             </span>
           </div>
           <div className="resume-card-actions">
             <a
-              href="/assets/SAHIL JAIN RESUME LATEST.jpg"
+              href="/assets/SAHIL JAIN RESUME DEC.jpg"
               download="Sahil_Jain_Resume.jpg"
               className="resume-btn resume-btn-primary"
             >
