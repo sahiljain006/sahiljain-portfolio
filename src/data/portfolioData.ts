@@ -145,7 +145,7 @@ export const SITE = {
       mockGrad: 'linear-gradient(135deg, #ECFDF5, #EFF6FF)',
       image: '/assets/CRICKIFY AI HERO.png',
       github: 'https://github.com/sahiljain006/CrickifyAI',
-      demoUrl: 'https://crickify.vercel.app',
+      demoUrl: 'https://crickify-ai.vercel.app',
     },
     {
       id: 'gymaiq',
